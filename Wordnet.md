@@ -66,7 +66,8 @@ Note original Wordnet db files have BOTH `part holonym` and `part meronym` edges
 
 ### Uby Wordnet
 
-Uby converter 0.7.0 on Wordnet 3.0 produces these synset relations:
+Uby converter 0.7.0 on Wordnet 3.0 produces these synset relations. 
+Notice that although `antonym` relations are present in Wordnet, they don't get imported!
 
 ```
 usage
