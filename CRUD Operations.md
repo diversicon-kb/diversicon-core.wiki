@@ -22,7 +22,7 @@ These are speculations on possible CRUD and provenance related scenarios.
 
 In Diversicon each LMF XML file should contain exactly one `LexicalResource`. This simplifies file management and provenance.
 
-#### Req 2: Minimize changes to imported LexicalResources
+#### Req 2: Imported LexicalResources shouldn't change
 
 A Diversicon database should always contain a faithful representation of the imported XMLs. To allow this, eventual changes to an imported `LexicalResource`  should be done in a controlled manner by Diversicon (i.e. ID renaming or edges added for computing transitive closure). This way at any time you should be able to export a LexicalResource to obtain something nearly identical to the original XML it came from. Some difference with the original could be admitted for provenance purposes, like i.e. additional metadata documentating the passage into Diversicon.
 
