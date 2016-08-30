@@ -2,6 +2,17 @@
 CRUD operations
 ============
 
+[Design requirements](design-requirements)
+
+[Create](#create)
+
+[Update](#update)
+
+[Delete](#delete)
+
+______________________________________________
+
+
 
 These are speculations on possible CRUD and provenance related scenarios.
 
