@@ -12,7 +12,7 @@ These are speculations on possible CRUD and provenance related scenarios.
 
 In Diversicon each LMF XML file should contain exactly one `LexicalResource`. This simplifies file management and provenance.
 
-##### Req 2: Allow faithful export of imported LexicalResources
+##### Req 2: Minimize changes to imported LexicalResources
 
 A Diversicon database should always contain a faithful representation of the imported XMLs. To allow this, eventual changes to an imported `LexicalResource`  should be done in a controlled manner by Diversicon (i.e. ID renaming or edges added for computing transitive closure). This way at any time you should be able to export a LexicalResource to obtain something nearly identical to the original XML it came from. Some difference with the original could be admitted for provenance purposes, like i.e. additional metadata documentating the passage into Diversicon.
 
@@ -26,17 +26,17 @@ There are different scenarios in which a user might want to update an existing `
 
 If you just want to append synsets under existing ones in an upper ontology, without actually modifying that ontology, It is sufficient to create a new `LexicalResource` XML and link synsets of another XML by using `SynsetRelations`:
 
-<img src="img/extension-2.svg?3">
+<img src="img/extension-2.png?3">
 
 #### Inserting middle synsets
 
 Suppose you have an upper ontology with two `Synsets` linked by a `hypernym` relation, and you want to extend the relation by inserting a third node between the two:
 
-<img src="img/extension-0.svg?3">
+<img src="img/extension-0.png?3">
 
 Currently, to achieve this goal without manually modifying the original resource, you can create a new `LexicalResource` holding the middle synset linked with a `hypernym` (a canonical relation) to the top node, and a `hyponym` (a non-canonical relation) to the bottom node. When importing the new LexicalResource Diversicon will automatically run a normalization procedure, which will create edges of canonical relations such as `hypernym`:
 
-<img src="img/extension-1.svg?3">
+<img src="img/extension-1.png?3">
 
 
 #### Updating existing synsets
