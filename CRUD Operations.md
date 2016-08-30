@@ -50,16 +50,16 @@ In some cases you might be forced to directly change the original `LexicalResour
 
 #### Updating existing synsets: Manual DB edit
 
-a.1) import the original XML into Diversicon, specifying to use a different namespace
-a.2) do the changes with some [Database browser](../master/docs/Database browsers.md)
-a.3) manually run the function `processGraph` to validate, normalize, and compute the transitive closure of the graph.
+1. import the original XML into Diversicon, specifying to use a different namespace
+2. do the changes with some [Database browser](../master/docs/Database browsers.md)
+3. manually run the function `processGraph` to validate, normalize, and compute the transitive closure of the graph.
 
 To keep track of changes, you could use some DB diff tool
 
 #### Updating existing synsets: Edit original XML
 
-b.1) modify the original XML, assigning a new namespace
-b.2) import the modified XML into Diversicon
+1. modify the original XML, assigning a new namespace
+2. import the modified XML into Diversicon
 
 To keep track of changes, you could use some diff tool, even versioning with git (not ideal, but could still work).
 
