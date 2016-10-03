@@ -14,11 +14,11 @@ From `diversicon/prj` folder, run
 mvn exec:java  -Dexec.args="s"
 ```
 
-This will generate diversicon-model/prj/src/main/resources/website/schema/1.0/diversicon.xsd
+This will generate `diversicon-model/prj/src/main/resources/website/schema/1.0/diversicon.xsd`
 
 
 ### XML Schema 1.1
 
-* Most precious cookbook for xml schema 1.1 assertions: [Definitive XML Schema book](http://www.datypic.com/books/defxmlschema/chapter14.html)
+* [Definitive XML Schema book](http://www.datypic.com/books/defxmlschema/chapter14.html):  A precious cookbook for xml schema 1.1 assertions!
 * [IBM guide](http://www.ibm.com/developerworks/library/x-xml11pt2/)
-* [important point](http://stackoverflow.com/a/25344978) about child/parent assertion dependencies
+* [Important point](http://stackoverflow.com/a/25344978) about child/parent assertion dependencies
