@@ -22,3 +22,4 @@ This will generate `diversicon-model/prj/src/main/resources/website/schema/1.0/d
 * [Definitive XML Schema book](http://www.datypic.com/books/defxmlschema/chapter14.html):  A precious cookbook for xml schema 1.1 assertions!
 * [IBM guide](http://www.ibm.com/developerworks/library/x-xml11pt2/)
 * [Important point](http://stackoverflow.com/a/25344978) about child/parent assertion dependencies
+* [Quckit tutorial]( http://www.quackit.com/xml/tutorial/xml_default_namespace.cfm) on understanding namespaces
