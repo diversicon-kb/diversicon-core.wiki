@@ -3,6 +3,8 @@
 
 [Guidelines](#guidelines)
 
+[Logging](#logging)
+
 [Documentation](#documentation)
 _________________________
 
@@ -78,15 +80,29 @@ We try to keep Diversicon as self-contained as possible. When a feature is not s
 #### Null values
 Null values are generally avoided and empty objects used instead. When no good empty object is found (for example for dates), we use `null`, marking type with JSR-305 `@Nullable` annotation (we considered using <a href="https://code.google.com/p/guava-libraries/wiki/UsingAndAvoidingNullExplained#Optional">Guava's Optional&lt;T&gt;</a> but is a bit verbose and might give issues with json serialization)
 
-#### Logging
-We use SLF4J API. As implementation during testing, we use Logback.
-
 #### Exceptions
 
 We don't use checked exceptions (the ones inheriting from `Exception`) and prefer runtime exceptions (that inherit from `RuntimeException`), so users can avoid try-catch boilerplate. Thrown exceptions _MUST_ be properly documented.
 
 
+### Logging
+We use SLF4J API. As implementation during testing, we use Logback.
+
+In tests we provide <a href="http://logback.qos.ch/" target="_blank"> logback</a> as `slf4j` implementation. 
+They are configured by default via XML files looked upon in this order :
+
+1. whatever is passed by command line: ` mvn test -Dlogback.configurationFile=path-to-my-logback.xml`
+2. `conf/logback-test.xml` as indicated in Maven surefire plugin configuration 
+3. `logback-test.xml` in [test resources](src/test/resources/logback-test.xml). 
+
+CAVEAT: stupid Eclipse doesn't pick those Surefire properties [by design](https://bugs.eclipse.org/bugs/show_bug.cgi?id=388683) , 
+nor allows to apply run settings to all tests (O_o) so I went to `Windows->Preferences->Java->Installed JREs->Default one->Edit` 
+and set default VM arguments to `-Dlogback.configurationFile=conf/logback-test.xml`. It's silly but could somewhat 
+make sense for other projects too.
+
+
 ### Documentation
 
-For documentation we use the program <a href="https://github.com/opendatatrentino/josman" target="_blank">Josman</a> and follow its guidelines.
+For documentation we use the program <a href="https://github.com/opendatatrentino/josman" target="_blank">Josman</a> 
+and follow its guidelines.
 
